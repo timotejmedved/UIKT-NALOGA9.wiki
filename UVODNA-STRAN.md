@@ -55,3 +55,17 @@ Funkcionalnosti izdelka:
 ![image](https://user-images.githubusercontent.com/17954677/211371897-63ba92fd-66a7-4624-9160-31293c8ae4d9.png)
 ![image](https://user-images.githubusercontent.com/17954677/211371927-2b637ee8-d685-4288-a4d2-5cc79dad4493.png)
 
+BPMN diagram prikazuje potek oddaje vloge za pogodbeno opravljanje službe v civilni zaščiti. Oseba
+najprej izpolni vlogo na portalu še prej pa se prijavi v portal. Ko je vloga izpolnjena se izvede 
+elektronski podpis. V naslednjem koraku vlog pregleda uradna oseba in sicer če je vloga nepravilno 
+izpolnjena se izbere razlog za nepravilno izpolnjeno vlogo ter se o tem obvesti državljana. V primeru 
+pa, da je bila vloga pravilno izpolnjena se v naslednjem koraku preverja starost, če državljan dosega 
+minimalno starost oziroma ne presega maksimalne starosti, če oseba ne ne izpolnjuje pogoja se 
+postopek avtomatsko zaključi. V primeru, da oseba izpolnjuje starostni pogoj nato sledi preverjanje
+državljanstva v primeru, da preverjanja državljanstva ne uspe se postopek avtomatsko zaključi, če pa 
+je preverjanje uspelo se vloga posreduje ministrstvu za obrambo. Ministrstvo za obrambo prejme 
+vlogo nakar začne odločanje, če vlogo odobrijo se podatki zabeležijo v evidenco v primeru, da pa je 
+vloga zavrnjena se poda razlog ter se odločba pošlje osebi. V primer da je bila vloga odobren pa se 
+prav tako pošlje odločba osebi.
+
+
