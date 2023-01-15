@@ -8,7 +8,12 @@ To so:
 * GitHub Actions s katerimilahko avtomatiziramo procese varovanja kode
 * podpira enkripcijo podatkov med prenašanje
 
+Omogoča sledenje spremembam, omogoča načrtovanje sprememb (schedulen->milestone)
+
+
 ### Podpora prakse BAI06.02
+GitHub omogoča spremljanje kritičnih sprememb. Kritične napake dodamo v Issue kjer se začne njihovo odpravljanje napak.
+
 
 
 ### Podpora prakse BAI06.03
@@ -16,6 +21,7 @@ GitHub v celoti omogoča sledenje spremembam v kodi. Kdo je naredil spremembo, k
 
 
 ### Podpora prakse BAI06.04
+GitHub prak tako podpira "zapiranje in dokumentiranje spremembo". To lahko dosežemo za branches (vejami).
 
 ## Katere metrike cilja BAI06 so na storitvi GitHub podprte samodejno?
-Samodejno podprte prakse na storitvi GitHUb so BAI06.03
+Samodejno podprte prakse na storitvi GitHub so BAI06.03
